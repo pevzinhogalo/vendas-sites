@@ -1,0 +1,77 @@
+{
+  "slug": "exemplo-clinica",
+  "projeto": "exemplo-clinica-rp",
+  "exemplo": true,
+  "status": "exemplo",
+  "nome": "Clínica Odontológica Riso Claro",
+  "nicho": "clinica",
+  "categoria": "Dentista",
+  "schemaTipo": "Dentist",
+  "cidade": "Ribeirão Preto",
+  "uf": "SP",
+  "bairro": "Centro",
+  "endereco": "Av. Exemplo, 456",
+  "telefone": "(16) 3333-0000",
+  "whatsapp": "",
+  "nota": 4.8,
+  "avaliacoes": 96,
+  "slogan": "Seu sorriso cuidado com calma e tecnologia.",
+  "subtitulo": "Clínica geral, implantes, clareamento e ortodontia no Centro de Ribeirão Preto. Primeira avaliação agendada pelo WhatsApp.",
+  "introServicos": "Tratamentos completos com planejamento claro e sem surpresas no orçamento.",
+  "servicos": [
+    {
+      "nome": "Clínica geral",
+      "descricao": "Limpeza, restaurações e prevenção para toda a família."
+    },
+    {
+      "nome": "Implantes dentários",
+      "descricao": "Reabilitação com planejamento digital e acompanhamento próximo."
+    },
+    {
+      "nome": "Clareamento",
+      "descricao": "Sorriso mais branco com técnica segura, no consultório ou em casa."
+    },
+    {
+      "nome": "Ortodontia",
+      "descricao": "Aparelhos fixos e alinhadores transparentes."
+    }
+  ],
+  "sobre": "Atendimento humanizado, explicação de cada etapa do tratamento e estrutura moderna. Nosso compromisso é que você se sinta à vontade desde a primeira consulta.",
+  "diferenciais": [
+    "Orçamento explicado antes de começar",
+    "Parcelamento facilitado",
+    "Atendimento para crianças e adultos",
+    "Esterilização rigorosa"
+  ],
+  "depoimentos": [
+    {
+      "autor": "Ana P.",
+      "texto": "Tinha pavor de dentista e fui super bem tratada. Explicam tudo com paciência.",
+      "nota": 5
+    },
+    {
+      "autor": "Carlos R.",
+      "texto": "Fiz implante e o resultado ficou ótimo. Equipe muito atenciosa.",
+      "nota": 5
+    },
+    {
+      "autor": "Juliana F.",
+      "texto": "Clínica limpa, pontual e preço justo. Recomendo de olhos fechados.",
+      "nota": 5
+    }
+  ],
+  "horario": [
+    [
+      "Segunda a sexta",
+      "8h às 19h"
+    ],
+    [
+      "Sábado",
+      "8h às 12h"
+    ]
+  ],
+  "chamadaFinal": "Agende sua avaliação",
+  "subChamadaFinal": "Responda pelo WhatsApp e escolha o melhor horário para você.",
+  "previa": "https://exemplo-clinica-rp.pevzinhogalo.workers.dev",
+  "publicadoEm": "2026-12-01T14:52:05.816Z"
+}

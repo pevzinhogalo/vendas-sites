@@ -1,0 +1,85 @@
+{
+  "slug": "exemplo-barbearia",
+  "projeto": "exemplo-barbearia-rp",
+  "exemplo": true,
+  "status": "exemplo",
+  "nome": "Barbearia Fio de Navalha",
+  "nicho": "barbearia",
+  "categoria": "Barbearia",
+  "cidade": "Ribeirão Preto",
+  "uf": "SP",
+  "bairro": "Jardim Botânico",
+  "endereco": "Rua Exemplo, 123",
+  "telefone": "(16) 99999-0000",
+  "whatsapp": "",
+  "instagram": "",
+  "nota": 4.9,
+  "avaliacoes": 187,
+  "slogan": "Corte afiado, atendimento sem pressa.",
+  "subtitulo": "Barba, cabelo e aquele acabamento caprichado no Jardim Botânico. Agende pelo WhatsApp e seja atendido no horário.",
+  "introServicos": "Profissionais experientes, produtos de qualidade e um ambiente pra você relaxar.",
+  "servicos": [
+    {
+      "nome": "Corte masculino",
+      "descricao": "Tesoura ou máquina, do clássico ao degradê, com lavagem e finalização.",
+      "preco": "R$ 45"
+    },
+    {
+      "nome": "Barba completa",
+      "descricao": "Toalha quente, navalha e hidratação. Barba alinhada do jeito certo.",
+      "preco": "R$ 35"
+    },
+    {
+      "nome": "Corte + barba",
+      "descricao": "O combo completo para sair renovado.",
+      "preco": "R$ 70"
+    },
+    {
+      "nome": "Sobrancelha e pigmentação",
+      "descricao": "Acabamento que faz diferença no visual.",
+      "preco": "a partir de R$ 15"
+    }
+  ],
+  "sobre": "Uma barbearia de bairro com padrão de primeira. Aqui cada cliente tem horário marcado, café passado na hora e um profissional que conhece seu estilo.",
+  "diferenciais": [
+    "Horário marcado, sem fila",
+    "Estacionamento fácil na rua",
+    "Aceitamos Pix e cartão",
+    "Ambiente climatizado"
+  ],
+  "depoimentos": [
+    {
+      "autor": "Rafael M.",
+      "texto": "Melhor degradê que já fiz. Atendimento pontual e ambiente top.",
+      "nota": 5
+    },
+    {
+      "autor": "Lucas A.",
+      "texto": "Barba impecável, toalha quente e muito capricho. Virei cliente fixo.",
+      "nota": 5
+    },
+    {
+      "autor": "Thiago S.",
+      "texto": "Agendei pelo WhatsApp e fui atendido na hora certinha. Recomendo.",
+      "nota": 5
+    }
+  ],
+  "horario": [
+    [
+      "Terça a sexta",
+      "9h às 20h"
+    ],
+    [
+      "Sábado",
+      "8h às 17h"
+    ],
+    [
+      "Domingo e segunda",
+      "Fechado"
+    ]
+  ],
+  "chamadaFinal": "Bora dar um tapa no visual?",
+  "subChamadaFinal": "Escolha o horário e confirme pelo WhatsApp em menos de 1 minuto.",
+  "previa": "https://exemplo-barbearia-rp.pevzinhogalo.workers.dev",
+  "publicadoEm": "2026-12-01T14:52:04.278Z"
+}

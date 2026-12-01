@@ -1,0 +1,52 @@
+// Um tema por nicho: cores, fontes e textos padrão de chamada.
+export const temas = {
+  clinica: {
+    fontes: "Plus+Jakarta+Sans:wght@400;600;800",
+    fonteTitulo: "'Plus Jakarta Sans', sans-serif",
+    fonteTexto: "'Plus Jakarta Sans', sans-serif",
+    bg: "#ffffff", bg2: "#f0f7f6", texto: "#0f1f1d", suave: "#4b5f5c",
+    cor: "#0f766e", corTexto: "#ffffff", heroBg: "linear-gradient(135deg,#e6f4f1 0%,#ffffff 60%)",
+    cta: "Agendar avaliação", icone: "🦷",
+  },
+  estetica: {
+    fontes: "Cormorant+Garamond:wght@500;700&family=Inter:wght@400;600",
+    fonteTitulo: "'Cormorant Garamond', serif",
+    fonteTexto: "'Inter', sans-serif",
+    bg: "#fffaf7", bg2: "#f8ece8", texto: "#2b1d1f", suave: "#6e5a5c",
+    cor: "#a8505f", corTexto: "#ffffff", heroBg: "linear-gradient(135deg,#f6e3df 0%,#fffaf7 65%)",
+    cta: "Agendar horário", icone: "✨",
+  },
+  barbearia: {
+    fontes: "Oswald:wght@500;700&family=Inter:wght@400;600",
+    fonteTitulo: "'Oswald', sans-serif",
+    fonteTexto: "'Inter', sans-serif",
+    bg: "#0e0e0e", bg2: "#181818", texto: "#f3f0ea", suave: "#a9a39a",
+    cor: "#d4a24c", corTexto: "#0e0e0e", heroBg: "radial-gradient(circle at 80% 20%,#2a2116 0%,#0e0e0e 60%)",
+    cta: "Agendar horário", icone: "💈",
+  },
+  servicos: {
+    fontes: "Archivo:wght@500;800&family=Inter:wght@400;600",
+    fonteTitulo: "'Archivo', sans-serif",
+    fonteTexto: "'Inter', sans-serif",
+    bg: "#ffffff", bg2: "#f1f5fb", texto: "#0b1730", suave: "#4a5876",
+    cor: "#1d4ed8", corTexto: "#ffffff", heroBg: "linear-gradient(135deg,#0b1f5c 0%,#1d4ed8 100%)", heroEscuro: true,
+    cta: "Pedir orçamento", icone: "🔧",
+  },
+  restaurante: {
+    fontes: "Fraunces:wght@600;800&family=Inter:wght@400;600",
+    fonteTitulo: "'Fraunces', serif",
+    fonteTexto: "'Inter', sans-serif",
+    bg: "#fffaf2", bg2: "#f7ecdc", texto: "#2a1a10", suave: "#6b5545",
+    cor: "#b4411a", corTexto: "#ffffff", heroBg: "linear-gradient(135deg,#f5dfc2 0%,#fffaf2 70%)",
+    cta: "Fazer pedido", icone: "🍽️",
+  },
+  advocacia: {
+    fontes: "Libre+Baskerville:wght@400;700&family=Inter:wght@400;600",
+    fonteTitulo: "'Libre Baskerville', serif",
+    fonteTexto: "'Inter', sans-serif",
+    bg: "#ffffff", bg2: "#f4f2ee", texto: "#141b2b", suave: "#525a6b",
+    cor: "#1e2a44", corTexto: "#ffffff", heroBg: "linear-gradient(135deg,#141b2b 0%,#1e2a44 100%)", heroEscuro: true,
+    destaque: "#b8925a",
+    cta: "Falar com um advogado", icone: "⚖️",
+  },
+};

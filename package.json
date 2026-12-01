@@ -1,0 +1,12 @@
+{
+  "name": "vendas-sites",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gerar": "node scripts/gerar.mjs",
+    "publicar": "NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt node scripts/publicar-worker.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
