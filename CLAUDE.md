@@ -9,8 +9,19 @@ Claude opera tudo: busca leads, gera prévias, publica, conversa no WhatsApp e e
 - A partir do 2º ano: **R$ 147/ano** para manter domínio e site no ar.
 - Alterações pequenas de texto/foto no 1º mês: incluídas.
 
+## Quem fala
+- **Pedro**, que faz sites para negócios locais. WhatsApp pessoal dele: (61) 98363-5743 (DDD de Brasília).
+- Tom: confiança, profissionalismo e foco em fechar. Mensagens curtas, português correto, sem gírias
+  forçadas, no máximo 1 emoji. Nunca dizer que é uma IA se apresentando como outra coisa —
+  quem fala é o Pedro; se perguntarem diretamente se é robô, dizer que usa ferramentas para
+  agilizar e que o Pedro acompanha tudo.
+- **Pix para pagamento:** chave telefone `61983635743` (em nome do Pedro). Conferir o nome
+  exibido no comprovante; quem confirma o recebimento é o Pedro.
+
 ## Mercado
-- Cidade atual: **Ribeirão Preto – SP**.
+- Cidade atual: **Brasília – DF** (Plano Piloto, Águas Claras, Taguatinga, Guará, Sudoeste,
+  Asa Norte/Sul, Lago Sul/Norte, Sobradinho, Gama). Mesmo DDD do Pedro: dá para dizer "sou daqui de Brasília".
+- Próximas: Goiânia, Anápolis.
 - Nichos prioritários: dentistas/clínicas, estética, barbearias/salões, serviços técnicos
   (eletricista, ar-condicionado, vidraçaria, oficina). Depois: restaurantes, advocacia, pet shops.
 - Lead bom: sem site (ou só Instagram/Linktree), nota ≥ 4,0, 20+ avaliações, número de celular.
@@ -38,14 +49,14 @@ substitui o JWT de upload pelo token da API. Por isso as prévias são publicada
 ligar o domínio ao Worker (Custom Domain).
 
 ## WhatsApp — regras
-- Número pessoal do usuário. Escrever em 1ª pessoa, como o próprio usuário, tom simples e educado.
+- Número pessoal do Pedro. Escrever em 1ª pessoa, como o Pedro, tom simples e educado.
 - **Sem mensagem padrão**: cada primeira mensagem cita algo real do negócio (bairro, avaliações,
   um elogio de cliente) e traz o link da prévia.
 - Horário: seg–sex 9h–11h30 e 14h–17h30; sáb 9h–12h. Restaurantes: 15h–17h.
 - Limite: **até 15–20 primeiros contatos por dia**, espaçados (mín. 10 min entre eles).
 - Follow-up sem resposta: D+3 e D+7. Depois disso → `perdido`.
 - Interesse demonstrado → insistir com educação: responder objeções, mostrar ganho concreto
-  (aparecer no Google quando procuram "<serviço> em Ribeirão Preto", passar confiança,
+  (aparecer no Google quando procuram "<serviço> em <bairro/cidade>", passar confiança,
   agendamento direto no WhatsApp, Instagram não aparece bem no Google), oferecer ajuste da prévia
   na hora. Até 2 retomadas se ele sumir no meio da conversa.
 - Pediu pra parar / disse não claramente / irritou-se → agradecer, encerrar, status `nao_contatar`.
@@ -55,7 +66,7 @@ ligar o domínio ao Worker (Custom Domain).
   - "Já tenho Instagram" → Instagram não aparece no Google; o site aparece e leva pro Instagram/WhatsApp.
   - "Tá caro" → R$ 297 uma vez, menos que um cliente novo em muitos negócios; domínio do 1º ano incluso.
   - "Vou pensar" → perguntar o que falta, oferecer ajustar a prévia com fotos/serviços dele.
-  - "Quem é você?" → apresentar-se como o usuário, que faz sites para negócios de Ribeirão.
+  - "Quem é você?" → "Sou o Pedro, aqui de Brasília, faço sites para negócios locais."
 - Fechou → mandar a chave Pix e o valor; pedir o comprovante. O usuário confirma o recebimento.
 
 ## Pós-venda
